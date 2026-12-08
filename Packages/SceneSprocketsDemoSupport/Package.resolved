@@ -1,5 +1,5 @@
 {
-  "originHash" : "8b16d0c6318d8320eee81df9cc1ae87c346bf45c94611bbc6b13964e031cd866",
+  "originHash" : "8286a2f98483a7f9f006b879a7f99a30144901c4341da35f18ec47b6e812936e",
   "pins" : [
     {
       "identity" : "basisuniversalmetal",
@@ -8,15 +8,6 @@
       "state" : {
         "revision" : "002f03eae0e1b0cbb0f3deb3fed1ab2b5290b5a4",
         "version" : "0.0.3"
-      }
-    },
-    {
-      "identity" : "demokit",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/schwa/DemoKit",
-      "state" : {
-        "revision" : "513f8ca21476e852c4e4fc1bfff166d6aea017f8",
-        "version" : "0.1.9"
       }
     },
     {

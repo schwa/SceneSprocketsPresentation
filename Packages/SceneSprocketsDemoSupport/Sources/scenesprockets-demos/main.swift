@@ -1,10 +1,9 @@
 import AppKit
-import DemoKit
 import Foundation
 import SceneSprocketsDemoSupport
 import SwiftUI
 
-// scenesprockets-demos                         open the demo picker
+// scenesprockets-demos                         open the presentation
 // scenesprockets-demos --list                  list demo ids
 // scenesprockets-demos --render <id> [file]    render a demo offscreen to a PNG (default: <id>.png)
 //                  [--size WxH] [--frames N] [--slide N] [--value Name=Number ...]
@@ -27,7 +26,9 @@ struct SceneGraphDemosApp: App {
     }
 
     var body: some Scene {
-        DemoPickerScene(demos: SceneGraphDemos.all)
+        WindowGroup(DemoCatalog.keynote.title) {
+            PresentationView()
+        }
     }
 }
 

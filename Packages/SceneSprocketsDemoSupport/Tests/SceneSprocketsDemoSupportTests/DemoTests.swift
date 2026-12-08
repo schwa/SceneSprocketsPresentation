@@ -1,5 +1,4 @@
 import CoreGraphics
-import DemoKit
 import GeometryLite3D
 import Metal
 import MetalSprockets
@@ -44,8 +43,7 @@ func keynoteSlideControlNamesAreUnique() {
 @Test
 @MainActor
 func sceneDemoViewInitBuildsNoScene() throws {
-    let demo = try #require(DemoCatalog.demos.first { $0.id == "keynote" })
-    let view = SceneDemoView(demo: demo)
+    let view = SceneDemoView(demo: DemoCatalog.keynote)
     #expect(view.builtScene == nil)
 }
 
@@ -650,14 +648,9 @@ func bumpNormalMapPointsUpOnTop() throws {
     #expect(green(row: 24) < 96)
 }
 
-// The catalog and the app's picker come from one list (#116); ids must still be unique.
 @Test
 @MainActor
-func catalogMatchesAppAndIDsAreUnique() {
-    // The app may add custom DemoViews after the catalog's scene demos.
-    let appIDs = SceneGraphDemos.all.map { $0.metadata.id.rawValue }
-    #expect(Array(appIDs.prefix(DemoCatalog.demos.count)) == DemoCatalog.demos.map(\.id))
-    #expect(Set(appIDs).count == appIDs.count)
+func demoIDsAreUnique() {
     let allIDs = TestScenes.all.map(\.id)
     #expect(Set(allIDs).count == allIDs.count)
 }

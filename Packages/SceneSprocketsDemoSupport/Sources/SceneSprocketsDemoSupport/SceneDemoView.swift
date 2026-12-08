@@ -1,4 +1,3 @@
-import DemoKit
 import MetalSprockets
 import MetalSprocketsUI
 import SceneSprockets
@@ -8,6 +7,8 @@ import SwiftUI
 
 // Renders one demo. The demo's scene is built the first time the body runs, not in init (#489).
 public struct SceneDemoView: View {
+    static let showsInspectorKey = "showsInspector"
+
     let demo: Demo
     @State private var session = LazyState<DemoSession>()
 
@@ -53,6 +54,7 @@ struct SceneDemoContentView: View {
     @State private var isImmersive = false
     // FPS, frame timing and scene counts (#131). Remembered across launches.
     @AppStorage("showsStatistics") private var showsStatistics = false
+    @AppStorage(SceneDemoView.showsInspectorKey) private var showsInspector = false
     // On small screens the code sample covers the scene, so it shows only when asked for.
     @State private var showsCodeSample = false
     // The safe area the scene draws under, so the statistics stay clear of the toolbar and status bar.
@@ -164,11 +166,26 @@ struct SceneDemoContentView: View {
                     cameraMatrix = scene.initialCameraMatrix
                 }
             }
+            Toggle("Inspector", systemImage: "sidebar.right", isOn: $showsInspector)
+                .help("Show the slide's controls and the scene outline")
         }
-        // DemoKit shows this in its own inspector, with a toolbar button to toggle it.
-        .demoConfiguration {
+        #if os(visionOS)
+        .sheet(isPresented: $showsInspector) {
+            NavigationStack {
+                DemoInspectorView(scene: scene)
+                    .toolbar {
+                        Button("Done") {
+                            showsInspector = false
+                        }
+                    }
+            }
+        }
+        #else
+        .inspector(isPresented: $showsInspector) {
             DemoInspectorView(scene: scene)
+                .inspectorColumnWidth(min: 200, ideal: 300, max: 1_200)
         }
+        #endif
     }
 }
 

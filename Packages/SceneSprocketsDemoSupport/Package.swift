@@ -21,7 +21,6 @@ let package = Package(
         .package(url: "https://github.com/schwa/SwiftMesh", .upToNextMinor(from: "0.1.0")),
         .package(url: "https://github.com/schwa/MetalSupport", .upToNextMinor(from: "1.0.7")),
         .package(url: "https://github.com/schwa/Interaction3D", .upToNextMinor(from: "0.2.2")),
-        .package(url: "https://github.com/schwa/DemoKit", .upToNextMinor(from: "0.1.9")),
         .package(url: "https://github.com/schwa/GoldenImage", exact: "0.1.7"), // 0.1.9 fails semi-transparent goldens (#4)
         .package(url: "https://github.com/schwa/MetalSprocketsParticles", .upToNextMinor(from: "0.2.1")),
         .package(url: "https://github.com/schwa/SwiftECS", .upToNextMinor(from: "0.2.0")),
@@ -43,7 +42,6 @@ let package = Package(
                 .product(name: "SceneSprocketsTerrain", package: "SceneSprocketsAddOns"),
                 .product(name: "SceneSprocketsVoxels", package: "SceneSprocketsAddOns"),
                 .product(name: "SceneSprocketsToon", package: "SceneSprocketsAddOns"),
-                .product(name: "DemoKit", package: "DemoKit"),
                 .product(name: "Interaction3D", package: "Interaction3D"),
                 .product(name: "MetalSprockets", package: "MetalSprockets"),
                 .product(name: "MetalSprocketsUI", package: "MetalSprockets"),
@@ -62,7 +60,6 @@ let package = Package(
             name: "scenesprockets-demos",
             dependencies: [
                 "SceneSprocketsDemoSupport",
-                .product(name: "DemoKit", package: "DemoKit"),
             ]
         ),
         .testTarget(
@@ -75,7 +72,6 @@ let package = Package(
                 .product(name: "MetalSprockets", package: "MetalSprockets"),
                 .product(name: "GoldenImage", package: "GoldenImage"),
                 .product(name: "GeometryLite3D", package: "GeometryLite3D"),
-                .product(name: "DemoKit", package: "DemoKit"),
             ],
             resources: [.copy("Golden Images")]
         ),

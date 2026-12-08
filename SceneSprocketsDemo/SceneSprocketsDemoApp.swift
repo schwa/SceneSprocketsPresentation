@@ -1,8 +1,8 @@
 import SceneSprocketsDemoSupport
 import SwiftUI
 
-// A thin shell: the demos live in the Packages/SceneSprocketsDemoSupport package (also runnable from the command
-// line as the scenesprockets-demos executable).
+// A thin shell: the presentation lives in the Packages/SceneSprocketsDemoSupport package (also runnable from the
+// command line as the scenesprockets-demos executable).
 @main
 struct SceneSprocketsDemoApp: App {
     #if os(iOS)
@@ -10,7 +10,7 @@ struct SceneSprocketsDemoApp: App {
     #endif
 
     var body: some Scene {
-        SceneGraphDemosScene()
+        PresentationScene()
     }
 }
 
