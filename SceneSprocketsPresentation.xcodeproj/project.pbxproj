@@ -11,35 +11,35 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		45C80D312E84475800136D6D /* SceneSprocketsDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SceneSprocketsDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45C80D312E84475800136D6D /* SceneSprocketsPresentation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SceneSprocketsPresentation.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		4528E8B42EF5FDDB00EC19C3 /* Exceptions for "SceneSprocketsDemo" folder in "SceneSprocketsDemo" target */ = {
+		4528E8B42EF5FDDB00EC19C3 /* Exceptions for "SceneSprocketsPresentation" folder in "SceneSprocketsPresentation" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 45C80D302E84475800136D6D /* SceneSprocketsDemo */;
+			target = 45C80D302E84475800136D6D /* SceneSprocketsPresentation */;
 		};
-		457C0F0530816E2500878743 /* Exceptions for "Packages" folder in "SceneSprocketsDemo" target */ = {
+		457C0F0530816E2500878743 /* Exceptions for "Packages" folder in "SceneSprocketsPresentation" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				SceneSprocketsDemoSupport,
 			);
-			target = 45C80D302E84475800136D6D /* SceneSprocketsDemo */;
+			target = 45C80D302E84475800136D6D /* SceneSprocketsPresentation */;
 		};
-		45CFGEXC2F64AAB2005F944D /* Exceptions for "Configuration" folder in "SceneSprocketsDemo" target */ = {
+		45CFGEXC2F64AAB2005F944D /* Exceptions for "Configuration" folder in "SceneSprocketsPresentation" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				"Project-Debug.xcconfig",
 				"Project-Release.xcconfig",
 				"Project-Shared.xcconfig",
-				"SceneSprocketsDemo-Debug.xcconfig",
-				"SceneSprocketsDemo-Release.xcconfig",
-				"SceneSprocketsDemo-Shared.xcconfig",
+				"SceneSprocketsPresentation-Debug.xcconfig",
+				"SceneSprocketsPresentation-Release.xcconfig",
+				"SceneSprocketsPresentation-Shared.xcconfig",
 			);
-			target = 45C80D302E84475800136D6D /* SceneSprocketsDemo */;
+			target = 45C80D302E84475800136D6D /* SceneSprocketsPresentation */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -47,23 +47,23 @@
 		457C0F0430816E2400878743 /* Packages */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				457C0F0530816E2500878743 /* Exceptions for "Packages" folder in "SceneSprocketsDemo" target */,
+				457C0F0530816E2500878743 /* Exceptions for "Packages" folder in "SceneSprocketsPresentation" target */,
 			);
 			path = Packages;
 			sourceTree = "<group>";
 		};
-		45C80D332E84475800136D6D /* SceneSprocketsDemo */ = {
+		45C80D332E84475800136D6D /* SceneSprocketsPresentation */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				4528E8B42EF5FDDB00EC19C3 /* Exceptions for "SceneSprocketsDemo" folder in "SceneSprocketsDemo" target */,
+				4528E8B42EF5FDDB00EC19C3 /* Exceptions for "SceneSprocketsPresentation" folder in "SceneSprocketsPresentation" target */,
 			);
-			path = SceneSprocketsDemo;
+			path = SceneSprocketsPresentation;
 			sourceTree = "<group>";
 		};
 		45CFGGRP2F64AA9A005F944D /* Configuration */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				45CFGEXC2F64AAB2005F944D /* Exceptions for "Configuration" folder in "SceneSprocketsDemo" target */,
+				45CFGEXC2F64AAB2005F944D /* Exceptions for "Configuration" folder in "SceneSprocketsPresentation" target */,
 			);
 			path = Configuration;
 			sourceTree = "<group>";
@@ -86,7 +86,7 @@
 			isa = PBXGroup;
 			children = (
 				45CFGGRP2F64AA9A005F944D /* Configuration */,
-				45C80D332E84475800136D6D /* SceneSprocketsDemo */,
+				45C80D332E84475800136D6D /* SceneSprocketsPresentation */,
 				457C0F0430816E2400878743 /* Packages */,
 				45C80D322E84475800136D6D /* Products */,
 			);
@@ -95,7 +95,7 @@
 		45C80D322E84475800136D6D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				45C80D312E84475800136D6D /* SceneSprocketsDemo.app */,
+				45C80D312E84475800136D6D /* SceneSprocketsPresentation.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -103,9 +103,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		45C80D302E84475800136D6D /* SceneSprocketsDemo */ = {
+		45C80D302E84475800136D6D /* SceneSprocketsPresentation */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 45C80D3C2E84475800136D6D /* Build configuration list for PBXNativeTarget "SceneSprocketsDemo" */;
+			buildConfigurationList = 45C80D3C2E84475800136D6D /* Build configuration list for PBXNativeTarget "SceneSprocketsPresentation" */;
 			buildPhases = (
 				45C80D2D2E84475800136D6D /* Sources */,
 				45C80D2E2E84475800136D6D /* Frameworks */,
@@ -117,15 +117,15 @@
 			);
 			fileSystemSynchronizedGroups = (
 				457C0F0430816E2400878743 /* Packages */,
-				45C80D332E84475800136D6D /* SceneSprocketsDemo */,
+				45C80D332E84475800136D6D /* SceneSprocketsPresentation */,
 				45CFGGRP2F64AA9A005F944D /* Configuration */,
 			);
-			name = SceneSprocketsDemo;
+			name = SceneSprocketsPresentation;
 			packageProductDependencies = (
 				45B050A730A38AE500B8D3D0 /* SceneSprocketsDemoSupport */,
 			);
-			productName = SceneSprocketsDemo;
-			productReference = 45C80D312E84475800136D6D /* SceneSprocketsDemo.app */;
+			productName = SceneSprocketsPresentation;
+			productReference = 45C80D312E84475800136D6D /* SceneSprocketsPresentation.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -143,7 +143,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 45C80D2C2E84475800136D6D /* Build configuration list for PBXProject "SceneSprocketsDemo" */;
+			buildConfigurationList = 45C80D2C2E84475800136D6D /* Build configuration list for PBXProject "SceneSprocketsPresentation" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -160,7 +160,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				45C80D302E84475800136D6D /* SceneSprocketsDemo */,
+				45C80D302E84475800136D6D /* SceneSprocketsPresentation */,
 			);
 		};
 /* End PBXProject section */
@@ -207,7 +207,7 @@
 		45C80D3D2E84475800136D6D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReferenceAnchor = 45CFGGRP2F64AA9A005F944D /* Configuration */;
-			baseConfigurationReferenceRelativePath = "SceneSprocketsDemo-Debug.xcconfig";
+			baseConfigurationReferenceRelativePath = "SceneSprocketsPresentation-Debug.xcconfig";
 			buildSettings = {
 				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera for augmented reality.";
 			};
@@ -216,7 +216,7 @@
 		45C80D3E2E84475800136D6D /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReferenceAnchor = 45CFGGRP2F64AA9A005F944D /* Configuration */;
-			baseConfigurationReferenceRelativePath = "SceneSprocketsDemo-Release.xcconfig";
+			baseConfigurationReferenceRelativePath = "SceneSprocketsPresentation-Release.xcconfig";
 			buildSettings = {
 				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera for augmented reality.";
 			};
@@ -225,7 +225,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		45C80D2C2E84475800136D6D /* Build configuration list for PBXProject "SceneSprocketsDemo" */ = {
+		45C80D2C2E84475800136D6D /* Build configuration list for PBXProject "SceneSprocketsPresentation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45C80D3A2E84475800136D6D /* Debug */,
@@ -234,7 +234,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		45C80D3C2E84475800136D6D /* Build configuration list for PBXNativeTarget "SceneSprocketsDemo" */ = {
+		45C80D3C2E84475800136D6D /* Build configuration list for PBXNativeTarget "SceneSprocketsPresentation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45C80D3D2E84475800136D6D /* Debug */,

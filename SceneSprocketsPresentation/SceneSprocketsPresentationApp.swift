@@ -4,7 +4,7 @@ import SwiftUI
 // A thin shell: the presentation lives in the Packages/SceneSprocketsDemoSupport package (also runnable from the
 // command line as the scenesprockets-demos executable).
 @main
-struct SceneSprocketsDemoApp: App {
+struct SceneSprocketsPresentationApp: App {
     #if os(iOS)
     @UIApplicationDelegateAdaptor private var appDelegate: AppDelegate
     #endif
