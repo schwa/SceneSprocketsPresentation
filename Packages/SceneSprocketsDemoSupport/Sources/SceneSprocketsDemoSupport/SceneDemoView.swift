@@ -231,7 +231,7 @@ private struct DemoSceneContent: View {
                 .sceneOverlay(scene.showsSelectionOutline || !scene.displayGizmos.isEmpty ? { @MainActor @Sendable [scene, selectionOutline] viewport in
                     try scene.overlayElement(viewport: viewport, outline: selectionOutline)
                 } : nil)
-                .sceneDecorations(id: scene.editorGizmos.rawValue, scene.editorGizmos.isEmpty ? nil : { [scene, displayScale] context, drawableSize in
+                .sceneDecorations(id: scene.editorGizmos.rawValue, scene.editorGizmos.isEmpty ? nil : { @MainActor @Sendable [scene, displayScale] context, drawableSize in
                     // Sized in view points, like hit testing.
                     let viewport = Viewport(cameraMatrix: context.cameraMatrix, projectionMatrix: context.projectionMatrix, viewSize: drawableSize / Float(displayScale), drawableSize: drawableSize)
                     return try scene.editorGizmosElement(viewport: viewport)

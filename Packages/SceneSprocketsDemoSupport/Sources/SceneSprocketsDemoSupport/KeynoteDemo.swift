@@ -2006,8 +2006,6 @@ public final class KeynoteDemo: DemoScene {
         codeSamples[ObjectIdentifier(slide)] = code
     }
 
-    // Lights reach only their own slide.
-    @discardableResult
     // The lighting that most slides share, so the deck looks the same from slide to slide (#689): a white key light
     // above and in front, and a dim cool fill from the left. Slides whose subject is lighting set up their own.
     private func addStandardLighting(to slide: SceneGraph.Node) {
@@ -2015,6 +2013,7 @@ public final class KeynoteDemo: DemoScene {
         addLight(to: slide, at: [-5, 3, 4], color: [0.6, 0.7, 1], intensity: 20, castsShadow: false)
     }
 
+    // Lights reach only their own slide.
     @discardableResult
     private func addLight(to parent: SceneGraph.Node, at position: SIMD3<Float>, color: SIMD3<Float> = [1, 1, 1], intensity: Float, castsShadow: Bool = true) -> SceneGraph.Node {
         var light = Light(type: .point, color: color, intensity: intensity, castsShadow: castsShadow)
