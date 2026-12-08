@@ -119,6 +119,23 @@ Not known yet: which test is slow, and whether the machine load (load average ~7
 
 ---
 
+## 6: App is built as a DemoKit demo catalog instead of a standalone app
+
++++
+status: new
+priority: low
+kind: task
+labels: area:demo,effort:m
+created: 2026-12-08T19:25:46Z
++++
+
+The app shows a single demo, the keynote, but it is still built on DemoKit: the support package depends on DemoKit, DemoKitDemos.swift registers KeynoteDemoView as a catalog demo, and SceneDemoView.swift, the scenesprockets-demos CLI and DemoTests.swift import it. The catalog layer (demo picker, Demo/CatalogDemoView types) adds indirection for one presentation.
+
+## Proposed fix (per schwa)
+Remove DemoKit and make this a normal app that shows the presentation directly.
+
+---
+
 ## Milestone M1: Demo
 
 +++
@@ -128,3 +145,5 @@ updated: 2026-11-23T02:14:51Z
 +++
 
 Demo app, keynote and SceneView UI.
+
+---
